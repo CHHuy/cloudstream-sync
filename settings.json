@@ -14,7 +14,7 @@
   "player_resize_enabled_key" : true,
   "prefer_media_type_key_2" : [ "11", "12", "13", "14", "15", "16", "0", "1", "2", "3", "4", "5", "7", "8", "9", "10" ],
   "show_media_info" : true,
-  "sync_last_push_hash" : "4dbc0c6b97a030e661b0021c1b77707b04e69de7baafdc4ef89550821078bd4a",
+  "sync_last_push_hash" : "b04aaddc431b4d0578b53af0bd352af9e5d645e43ec7c857e6189439df9dcb4d",
   "prerelease_update" : false,
   "player_default_key" : "null:com.lagradost.cloudstream3.actions.AlwaysAskAction",
   "playback_speed_enabled_key" : true,
