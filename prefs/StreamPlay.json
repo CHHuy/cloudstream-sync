@@ -1,1 +1,4 @@
-{"cached_api_base":"https://api.tmdb.org/3","provider_concurrency":40}
+{
+  "cached_api_base" : "https://api.tmdb.org/3",
+  "provider_concurrency" : 40
+}
