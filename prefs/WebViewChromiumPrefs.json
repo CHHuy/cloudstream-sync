@@ -1,6 +1,1 @@
-{
-  "lastVersionCodeUsed" : 812709203,
-  "CachedFlagsEnabled" : [ "WebViewMultiProfileSkipDefaultProfile", "EnablePerfettoSystemTracing", "WebViewReducedSeedExpiration", "WebViewReducedSeedRequestPeriod" ],
-  "CachedFlagsDisabled" : [ "WebViewMoveWorkToProviderInit" ],
-  "CachedParams" : [ ]
-}
+{"lastVersionCodeUsed":812709203,"CachedFlagsEnabled":["WebViewMultiProfileSkipDefaultProfile","EnablePerfettoSystemTracing","WebViewReducedSeedExpiration","WebViewReducedSeedRequestPeriod"],"CachedFlagsDisabled":["WebViewMoveWorkToProviderInit"],"CachedParams":[]}
